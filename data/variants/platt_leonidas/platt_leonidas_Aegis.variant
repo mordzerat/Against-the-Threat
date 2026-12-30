@@ -1,0 +1,58 @@
+{
+  "displayName": "Aegis",
+  "variantId": "platt_leonidas_Aegis",
+  "hullId": "platt_leonidas",
+  "goalVariant": true,
+  "fluxVents": 29,
+  "fluxCapacitors": 13,
+  "hullMods": [
+    "targetingunit",
+    "hardenedshieldemitter",
+    "missleracks",
+    "pointdefenseai",
+    "turretgyros",
+    "reinforcedhull"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W01": "mark9"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W02": "hveldriver",
+        "W03": "hveldriver"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W06": "irautolance"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W04": "dragon"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W05": "heavyburst",
+        "W07": "pdburst",
+        "W08": "pdburst"
+      }
+    }
+  ]
+}

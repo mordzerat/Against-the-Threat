@@ -1,0 +1,85 @@
+{
+  "displayName": "Screen",
+  "variantId": "platt_orpheus_Screen",
+  "hullId": "platt_orpheus",
+  "goalVariant": true,
+  "fluxVents": 47,
+  "fluxCapacitors": 39,
+  "hullMods": [
+    "targetingunit",
+    "hardenedshieldemitter",
+    "missleracks",
+    "turretgyros",
+    "fluxbreakers",
+    "stabilizedshieldemitter",
+    "magazines",
+    "reinforcedhull"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W01": "autopulse"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W05": "mark9",
+        "W06": "mark9"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W07": "hil"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W03": "irautolance",
+        "W04": "irautolance"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W02": "jackhammer"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W09": "sabot",
+        "W10": "sabot"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W08": "guardian",
+        "W11": "dualflak",
+        "W12": "dualflak",
+        "W13": "pdburst",
+        "W14": "pdlaser",
+        "W15": "pdlaser"
+      }
+    }
+  ],
+  "wings": [
+    "broadsword_wing",
+    "broadsword_wing",
+    "trident_wing",
+    "dagger_wing"
+  ]
+}

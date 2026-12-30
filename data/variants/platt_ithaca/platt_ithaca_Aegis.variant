@@ -1,0 +1,51 @@
+{
+  "displayName": "Aegis",
+  "variantId": "platt_ithaca_Aegis",
+  "hullId": "platt_ithaca",
+  "goalVariant": true,
+  "fluxVents": 14,
+  "fluxCapacitors": 6,
+  "hullMods": [
+    "hardenedshieldemitter",
+    "missile_autoloader",
+    "pointdefenseai",
+    "turretgyros",
+    "stabilizedshieldemitter",
+    "reinforcedhull"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W01": "hveldriver"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "ALTERNATING",
+      "weapons": {
+        "W06": "gorgon",
+        "W07": "gorgon"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W02": "heavyburst",
+        "W03": "heavyburst",
+        "W04": "pdburst",
+        "W05": "pdlaser",
+        "W08": "vulcan"
+      }
+    }
+  ],
+  "wings": [
+    "broadsword_wing",
+    "broadsword_wing",
+    "dagger_wing"
+  ]
+}

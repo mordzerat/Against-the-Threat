@@ -1,0 +1,81 @@
+{
+  "combatMedium": {
+    "platt_ravelin_Screen": 0.76,
+    "platt_xiphos_Screen": 0.76,
+    "platt_pheron_Screen": 0.76,
+    "platt_ravelin_Aegis": 0.95,
+    "platt_xiphos_Aegis": 0.95,
+    "platt_pheron_Aegis": 0.95,
+    "platt_pheron_Overridden": 0.19,
+    "platt_ravelin_Overridden": 0.19,
+    "platt_xiphos_Overridden": 0.19
+  },
+  "combatLarge": {
+    "platt_antaion_Screen": 0.76,
+    "platt_akontion_Screen": 0.76,
+    "platt_leonidas_Screen": 0.76,
+    "platt_myrina_Screen": 0.76,
+    "platt_antaion_Aegis": 0.95,
+    "platt_akontion_Aegis": 0.95,
+    "platt_leonidas_Aegis": 1.14,
+    "platt_myrina_Aegis": 0.95,
+    "platt_akontion_Overridden": 0.19,
+    "platt_antaion_Overridden": 0.19,
+    "platt_myrina_Overridden": 0.19
+  },
+  "carrierSmall": {
+    "platt_galene_Screen": 0.76,
+    "platt_galene_Aegis": 0.95,
+    "platt_galene_Overridden": 0.19
+  },
+  "carrierMedium": {
+    "platt_ithaca_Screen": 0.76,
+    "platt_halcyon_Screen": 0.76,
+    "platt_ithaca_Aegis": 0.95,
+    "platt_halcyon_Aegis": 0.95,
+    "platt_ithaca_Overridden": 0.19,
+    "platt_halcyon_Overridden": 0.19
+  },
+  "carrierLarge": {
+    "platt_asteria_Screen": 0.76,
+    "platt_cybele_Screen": 0.76,
+    "platt_orpheus_Screen": 0.072,
+    "platt_asteria_Aegis": 1.14,
+    "platt_cybele_Aegis": 1.14,
+    "platt_orpheus_Aegis": 0.108
+  },
+  "combatCapital": {
+    "platt_peltast_Screen": 0.52,
+    "platt_theron_Screen": 0.52,
+    "platt_zephyr_Screen": 0.52,
+    "platt_lysander_Screen": 0.52,
+    "platt_theseus_Screen": 0.52,
+    "platt_strymon_Screen": 0.44,
+    "platt_plataea_Screen": 0.44,
+    "platt_isthmus_Screen": 0.44,
+    "platt_menelaus_Screen": 0.224,
+    "platt_tethys_Screen": 0.224,
+    "platt_iapetus_Screen": 0.072,
+    "platt_talos_Screen": 0.072,
+    "platt_aegaeon_Screen": 0.072,
+    "platt_tantalus_Screen": 0.072,
+    "platt_aegisthus_Screen": 0.224,
+    "platt_amphipolis_Screen": 0.44,
+    "platt_peltast_Aegis": 0.78,
+    "platt_theron_Aegis": 0.78,
+    "platt_zephyr_Aegis": 0.78,
+    "platt_lysander_Aegis": 0.78,
+    "platt_theseus_Aegis": 0.78,
+    "platt_strymon_Aegis": 0.66,
+    "platt_plataea_Aegis": 0.66,
+    "platt_isthmus_Aegis": 0.66,
+    "platt_menelaus_Aegis": 0.336,
+    "platt_tethys_Aegis": 0.336,
+    "platt_iapetus_Aegis": 0.108,
+    "platt_talos_Aegis": 0.108,
+    "platt_aegaeon_Aegis": 0.108,
+    "platt_tantalus_Aegis": 0.108,
+    "platt_aegisthus_Aegis": 0.336,
+    "platt_amphipolis_Aegis": 0.66
+  }
+}

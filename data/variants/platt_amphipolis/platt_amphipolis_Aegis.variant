@@ -1,0 +1,71 @@
+{
+  "displayName": "Aegis",
+  "variantId": "platt_amphipolis_Aegis",
+  "hullId": "platt_amphipolis",
+  "goalVariant": true,
+  "fluxVents": 50,
+  "fluxCapacitors": 25,
+  "hullMods": [
+    "targetingunit",
+    "hardenedshieldemitter",
+    "missleracks",
+    "pointdefenseai",
+    "turretgyros",
+    "reinforcedhull"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W01": "mark9"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W02": "mark9"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W03": "hil"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W07": "gorgonpod"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W08": "dragon"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W04": "guardian",
+        "W05": "flak",
+        "W06": "flak",
+        "W09": "vulcan",
+        "W10": "vulcan",
+        "W11": "pdburst",
+        "W12": "pdlaser",
+        "W13": "pdlaser",
+        "W14": "pdburst",
+        "W15": "vulcan"
+      }
+    }
+  ]
+}

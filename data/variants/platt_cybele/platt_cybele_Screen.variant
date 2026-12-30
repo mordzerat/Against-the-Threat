@@ -1,0 +1,54 @@
+{
+  "displayName": "Screen",
+  "variantId": "platt_cybele_Screen",
+  "hullId": "platt_cybele",
+  "goalVariant": true,
+  "fluxVents": 50,
+  "fluxCapacitors": 15,
+  "hullMods": [
+    "targetingunit",
+    "hardenedshieldemitter",
+    "reinforcedhull",
+    "turretgyros",
+    "stabilizedshieldemitter"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W05": "gauss"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W03": "harpoonpod"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W01": "pdburst",
+        "W02": "pdburst",
+        "W04": "devastator",
+        "W06": "heavyburst",
+        "W07": "heavyburst",
+        "W08": "vulcan",
+        "W09": "vulcan",
+        "W10": "heavyburst"
+      }
+    }
+  ],
+  "wings": [
+    "broadsword_wing",
+    "broadsword_wing",
+    "broadsword_wing",
+    "hoplon_wing",
+    "hoplon_wing"
+  ]
+}

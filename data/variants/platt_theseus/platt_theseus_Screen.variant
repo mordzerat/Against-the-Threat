@@ -1,0 +1,62 @@
+{
+  "displayName": "Screen",
+  "variantId": "platt_theseus_Screen",
+  "hullId": "platt_theseus",
+  "goalVariant": true,
+  "fluxVents": 26,
+  "fluxCapacitors": 15,
+  "hullMods": [
+    "targetingunit",
+    "hardenedshieldemitter",
+    "missleracks",
+    "pointdefenseai",
+    "turretgyros",
+    "reinforcedhull"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W01": "mark9"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W06": "heavyac"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W03": "sabotpod"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W08": "annihilator",
+        "W09": "annihilator"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W02": "devastator",
+        "W04": "heavyburst",
+        "W05": "heavyburst",
+        "W07": "flak",
+        "W10": "pdburst",
+        "W11": "pdlaser",
+        "W12": "pdlaser"
+      }
+    }
+  ]
+}

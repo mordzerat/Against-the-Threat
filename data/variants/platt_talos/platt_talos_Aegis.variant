@@ -1,0 +1,81 @@
+{
+  "displayName": "Aegis",
+  "variantId": "platt_talos_Aegis",
+  "hullId": "platt_talos",
+  "goalVariant": true,
+  "fluxVents": 50,
+  "fluxCapacitors": 20,
+  "hullMods": [
+    "targetingunit",
+    "hardenedshieldemitter",
+    "missleracks",
+    "pointdefenseai",
+    "fluxbreakers",
+    "stabilizedshieldemitter",
+    "eccm",
+    "magazines",
+    "reinforcedhull"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W01": "mark9",
+        "W02": "mark9",
+        "W03": "mark9"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W08": "hil",
+        "W11": "heavymauler"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W10": "hveldriver"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W06": "dragon"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W07": "gorgonpod"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W14": "squall"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W04": "devastator",
+        "W05": "devastator",
+        "W09": "guardian",
+        "W12": "pdburst",
+        "W13": "pdlaser",
+        "W15": "pdlaser",
+        "W16": "pdburst"
+      }
+    }
+  ]
+}

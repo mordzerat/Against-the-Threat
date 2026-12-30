@@ -1,0 +1,51 @@
+{
+  "displayName": "Overridden",
+  "variantId": "platt_myrina_Overridden",
+  "hullId": "platt_myrina",
+  "goalVariant": true,
+  "fluxVents": 26,
+  "fluxCapacitors": 8,
+  "hullMods": [
+    "safetyoverrides",
+    "hardened_subsystems",
+    "hardenedshieldemitter",
+    "magazines"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W02": "heavyblaster",
+        "W03": "heavyblaster"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W01": "multineedler"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W04": "gorgon",
+        "W05": "gorgon"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W06": "vulcan",
+        "W07": "vulcan",
+        "W08": "pdlaser",
+        "W09": "pdlaser"
+      }
+    }
+  ]
+}

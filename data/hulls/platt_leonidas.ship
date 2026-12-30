@@ -1,0 +1,330 @@
+{
+  "bounds": [
+    107.44,
+    -17.46,
+    100.15,
+    -28.49,
+    84.66,
+    -32.16,
+    58.23,
+    -32.16,
+    50.03,
+    -45.03,
+    71.9,
+    -50.54,
+    79.19,
+    -60.65,
+    77.37,
+    -77.19,
+    58.23,
+    -88.22,
+    32.72,
+    -88.22,
+    24.52,
+    -96.49,
+    -3.73,
+    -98.32,
+    -20.14,
+    -89.14,
+    -26.52,
+    -75.35,
+    -46.56,
+    -68.92,
+    -59.32,
+    -79.03,
+    -84.84,
+    -79.03,
+    -97.6,
+    -71.68,
+    -100.33,
+    -56.05,
+    -90.31,
+    -45.03,
+    -96.69,
+    -35.84,
+    -107.62,
+    -27.57,
+    -110.35,
+    -6.43,
+    -110.35,
+    6.43,
+    -107.62,
+    27.57,
+    -96.69,
+    35.84,
+    -90.31,
+    45.03,
+    -100.33,
+    56.05,
+    -97.6,
+    71.68,
+    -84.84,
+    79.03,
+    -59.32,
+    79.03,
+    -46.56,
+    68.92,
+    -26.52,
+    75.35,
+    -20.14,
+    89.14,
+    -3.73,
+    98.32,
+    24.52,
+    96.49,
+    32.72,
+    88.22,
+    58.23,
+    88.22,
+    77.37,
+    77.19,
+    79.19,
+    60.65,
+    71.9,
+    50.54,
+    50.03,
+    45.03,
+    58.23,
+    32.16,
+    84.66,
+    32.16,
+    100.15,
+    28.49,
+    107.44,
+    17.46
+  ],
+  "builtInMods": [
+    "armoredweapons",
+    "fluxshunt",
+    "platt_impact_baffles"
+  ],
+  "center": [
+    102,
+    114
+  ],
+  "collisionRadius": 126,
+  "coversColor": "220,205,167,255",
+  "engineSlots": [
+    {
+      "angle": 180,
+      "location": [
+        -108.53,
+        8.27
+      ],
+      "style": "MIDLINE",
+      "length": 60.15,
+      "width": 13.78,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -108.53,
+        -8.27
+      ],
+      "style": "MIDLINE",
+      "length": 60.15,
+      "width": 13.78,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -106.71,
+        22.05
+      ],
+      "style": "MIDLINE",
+      "length": 56.5,
+      "width": 12.86,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -106.71,
+        -22.05
+      ],
+      "style": "MIDLINE",
+      "length": 56.5,
+      "width": 12.86,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -98.51,
+        33.08
+      ],
+      "style": "MIDLINE",
+      "length": 36.45,
+      "width": 8.27,
+      "contrailSize": 32
+    },
+    {
+      "angle": 180,
+      "location": [
+        -98.51,
+        -33.08
+      ],
+      "style": "MIDLINE",
+      "length": 36.45,
+      "width": 8.27,
+      "contrailSize": 32
+    },
+    {
+      "angle": 180,
+      "location": [
+        -98.51,
+        56.05
+      ],
+      "style": "MIDLINE",
+      "length": 56.5,
+      "width": 12.86,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -98.51,
+        -56.05
+      ],
+      "style": "MIDLINE",
+      "length": 56.5,
+      "width": 12.86,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -96.69,
+        68.92
+      ],
+      "style": "MIDLINE",
+      "length": 43.74,
+      "width": 10.11,
+      "contrailSize": 32
+    },
+    {
+      "angle": 180,
+      "location": [
+        -96.69,
+        -68.92
+      ],
+      "style": "MIDLINE",
+      "length": 43.74,
+      "width": 10.11,
+      "contrailSize": 32
+    }
+  ],
+  "height": 226,
+  "hullId": "platt_leonidas",
+  "hullName": "Leonidas",
+  "hullSize": "CRUISER",
+  "shieldCenter": [
+    -1.0,
+    0.0
+  ],
+  "shieldRadius": 126,
+  "spriteName": "graphics/ships/platt/platt_leonidas.png",
+  "style": "MIDLINE",
+  "viewOffset": 0,
+  "weaponSlots": [
+    {
+      "angle": 0,
+      "arc": 158,
+      "id": "W01",
+      "locations": [
+        74.64,
+        0.0
+      ],
+      "mount": "TURRET",
+      "size": "LARGE",
+      "type": "BALLISTIC"
+    },
+    {
+      "angle": 23,
+      "arc": 174,
+      "id": "W02",
+      "locations": [
+        50.03,
+        58.81
+      ],
+      "mount": "TURRET",
+      "size": "MEDIUM",
+      "type": "BALLISTIC"
+    },
+    {
+      "angle": -23,
+      "arc": 174,
+      "id": "W03",
+      "locations": [
+        50.03,
+        -58.81
+      ],
+      "mount": "TURRET",
+      "size": "MEDIUM",
+      "type": "BALLISTIC"
+    },
+    {
+      "angle": 0,
+      "arc": 171,
+      "id": "W04",
+      "locations": [
+        11.76,
+        0.0
+      ],
+      "mount": "TURRET",
+      "size": "MEDIUM",
+      "type": "MISSILE"
+    },
+    {
+      "angle": 40,
+      "arc": 207,
+      "id": "W05",
+      "locations": [
+        4.47,
+        45.03
+      ],
+      "mount": "TURRET",
+      "size": "MEDIUM",
+      "type": "ENERGY"
+    },
+    {
+      "angle": -40,
+      "arc": 207,
+      "id": "W06",
+      "locations": [
+        4.47,
+        -45.03
+      ],
+      "mount": "TURRET",
+      "size": "MEDIUM",
+      "type": "ENERGY"
+    },
+    {
+      "angle": 125,
+      "arc": 229,
+      "id": "W07",
+      "locations": [
+        -9.2,
+        74.43
+      ],
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "ENERGY"
+    },
+    {
+      "angle": -125,
+      "arc": 229,
+      "id": "W08",
+      "locations": [
+        -9.2,
+        -74.43
+      ],
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "ENERGY"
+    }
+  ],
+  "width": 204
+}

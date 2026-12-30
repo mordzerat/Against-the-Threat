@@ -1,0 +1,70 @@
+{
+  "displayName": "Aegis",
+  "variantId": "platt_strymon_Aegis",
+  "hullId": "platt_strymon",
+  "goalVariant": true,
+  "fluxVents": 50,
+  "fluxCapacitors": 23,
+  "hullMods": [
+    "targetingunit",
+    "hardenedshieldemitter",
+    "missleracks",
+    "pointdefenseai",
+    "turretgyros",
+    "reinforcedhull"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W01": "mark9"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W02": "hephag"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W05": "irautolance"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W06": "sabotpod"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W07": "dragon"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W03": "devastator",
+        "W04": "devastator",
+        "W08": "flak",
+        "W09": "flak",
+        "W10": "pdburst",
+        "W11": "pdlaser",
+        "W12": "vulcan",
+        "W13": "vulcan",
+        "W14": "pdlaser"
+      }
+    }
+  ]
+}

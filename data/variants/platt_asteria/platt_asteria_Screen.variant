@@ -1,0 +1,64 @@
+{
+  "displayName": "Screen",
+  "variantId": "platt_asteria_Screen",
+  "hullId": "platt_asteria",
+  "goalVariant": true,
+  "fluxVents": 43,
+  "fluxCapacitors": 13,
+  "hullMods": [
+    "targetingunit",
+    "hardenedshieldemitter",
+    "pointdefenseai",
+    "reinforcedhull",
+    "turretgyros",
+    "stabilizedshieldemitter"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W02": "gauss"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W05": "irautolance",
+        "W06": "irautolance"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W03": "harpoonpod",
+        "W04": "harpoonpod"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W01": "devastator",
+        "W07": "vulcan",
+        "W08": "pdburst",
+        "W09": "pdburst",
+        "W10": "dualflak",
+        "W11": "dualflak",
+        "W12": "pdlaser",
+        "W13": "pdlaser",
+        "W14": "pdburst"
+      }
+    }
+  ],
+  "wings": [
+    "broadsword_wing",
+    "broadsword_wing",
+    "broadsword_wing",
+    "hoplon_wing"
+  ]
+}

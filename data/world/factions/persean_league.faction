@@ -1,0 +1,91 @@
+{
+  "knownShips": {
+    "hulls": [
+      "platt_aegaeon",
+      "platt_aegisthus",
+      "platt_akontion",
+      "platt_amphipolis",
+      "platt_antaion",
+      "platt_asteria",
+      "platt_cybele",
+      "platt_galene",
+      "platt_halcyon",
+      "platt_iapetus",
+      "platt_isthmus",
+      "platt_ithaca",
+      "platt_leonidas",
+      "platt_lysander",
+      "platt_menelaus",
+      "platt_myrina",
+      "platt_orpheus",
+      "platt_peltast",
+      "platt_pheron",
+      "platt_plataea",
+      "platt_ravelin",
+      "platt_strymon",
+      "platt_talos",
+      "platt_tantalus",
+      "platt_tethys",
+      "platt_theron",
+      "platt_theseus",
+      "platt_xiphos",
+      "platt_zephyr"
+    ]
+  },
+  "knownWeapons": {
+    "weapons": [
+      "annihilator",
+      "annihilatorpod",
+      "autopulse",
+      "chaingun",
+      "cyclone",
+      "devastator",
+      "dualflak",
+      "gauss",
+      "hammerrack",
+      "harpoonpod",
+      "heavyblaster",
+      "heavymortar",
+      "heavyneedler",
+      "hephag",
+      "hveldriver",
+      "ionpulser",
+      "irpulse",
+      "jackhammer",
+      "lightneedler",
+      "locust",
+      "mark9",
+      "multineedler",
+      "pilum",
+      "pulselaser",
+      "sabot",
+      "sabotpod",
+      "squall",
+      "vulcan"
+    ]
+  },
+  "knownFighters": {
+    "fighters": [
+      "broadsword_wing",
+      "dagger_wing",
+      "hoplon_wing",
+      "longbow_wing",
+      "trident_wing"
+    ]
+  },
+  "knownHullMods": {
+    "hullMods": [
+      "eccm",
+      "expanded_deck_crew",
+      "fluxbreakers",
+      "hardenedshieldemitter",
+      "magazines",
+      "missleracks",
+      "pointdefenseai",
+      "reinforcedhull",
+      "stabilizedshieldemitter",
+      "targetingunit",
+      "turretgyros"
+    ]
+  }
+}

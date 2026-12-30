@@ -1,0 +1,47 @@
+{
+  "displayName": "Screen",
+  "variantId": "platt_myrina_Screen",
+  "hullId": "platt_myrina",
+  "goalVariant": true,
+  "fluxVents": 29,
+  "fluxCapacitors": 17,
+  "hullMods": [
+    "targetingunit",
+    "hardenedshieldemitter",
+    "missleracks",
+    "turretgyros",
+    "stabilizedshieldemitter",
+    "reinforcedhull"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W02": "pulselaser"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W04": "sabot",
+        "W05": "sabot"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W01": "devastator",
+        "W03": "heavyburst",
+        "W06": "vulcan",
+        "W07": "vulcan",
+        "W08": "pdburst",
+        "W09": "pdlaser"
+      }
+    }
+  ]
+}

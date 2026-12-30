@@ -1,0 +1,56 @@
+{
+  "displayName": "Overridden",
+  "variantId": "platt_akontion_Overridden",
+  "hullId": "platt_akontion",
+  "goalVariant": true,
+  "fluxVents": 12,
+  "fluxCapacitors": 6,
+  "hullMods": [
+    "safetyoverrides",
+    "hardened_subsystems",
+    "hardenedshieldemitter",
+    "missleracks"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W04": "chaingun"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W03": "heavymg"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W01": "dragon"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W02": "gorgonpod"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W05": "pdlaser",
+        "W06": "pdlaser",
+        "W07": "pdlaser",
+        "W08": "pdlaser"
+      }
+    }
+  ]
+}

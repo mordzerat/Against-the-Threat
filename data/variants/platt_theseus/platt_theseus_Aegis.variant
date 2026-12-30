@@ -1,0 +1,62 @@
+{
+  "displayName": "Aegis",
+  "variantId": "platt_theseus_Aegis",
+  "hullId": "platt_theseus",
+  "goalVariant": true,
+  "fluxVents": 26,
+  "fluxCapacitors": 12,
+  "hullMods": [
+    "targetingunit",
+    "hardenedshieldemitter",
+    "missleracks",
+    "pointdefenseai",
+    "turretgyros",
+    "reinforcedhull"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W01": "mark9"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W06": "hveldriver"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W03": "dragon"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "ALTERNATING",
+      "weapons": {
+        "W08": "gorgon",
+        "W09": "gorgon"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W02": "devastator",
+        "W04": "heavyburst",
+        "W05": "heavyburst",
+        "W07": "flak",
+        "W10": "pdburst",
+        "W11": "pdlaser",
+        "W12": "pdlaser"
+      }
+    }
+  ]
+}

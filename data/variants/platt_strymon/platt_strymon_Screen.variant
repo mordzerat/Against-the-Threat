@@ -1,0 +1,71 @@
+{
+  "displayName": "Screen",
+  "variantId": "platt_strymon_Screen",
+  "hullId": "platt_strymon",
+  "goalVariant": true,
+  "fluxVents": 36,
+  "fluxCapacitors": 21,
+  "hullMods": [
+    "targetingunit",
+    "hardenedshieldemitter",
+    "missleracks",
+    "pointdefenseai",
+    "turretgyros",
+    "magazines",
+    "reinforcedhull"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W01": "multineedler"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W02": "hephag"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W05": "irautolance"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W06": "sabotpod"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W07": "jackhammer"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W03": "devastator",
+        "W04": "devastator",
+        "W08": "flak",
+        "W09": "flak",
+        "W10": "pdburst",
+        "W11": "pdlaser",
+        "W12": "vulcan",
+        "W13": "vulcan",
+        "W14": "pdlaser"
+      }
+    }
+  ]
+}

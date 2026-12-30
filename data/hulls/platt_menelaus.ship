@@ -1,0 +1,374 @@
+{
+  "bounds": [
+    323.89,
+    -21.98,
+    309.23,
+    -42.73,
+    246.92,
+    -51.28,
+    216.38,
+    -70.81,
+    160.17,
+    -72.03,
+    112.52,
+    -94.01,
+    57.54,
+    -102.56,
+    24.56,
+    -84.24,
+    -4.77,
+    -91.57,
+    -4.77,
+    -112.33,
+    57.54,
+    -125.76,
+    73.43,
+    -140.41,
+    70.98,
+    -161.16,
+    47.77,
+    -172.15,
+    -8.43,
+    -179.48,
+    -71.96,
+    -202.67,
+    -164.82,
+    -203.9,
+    -188.03,
+    -186.8,
+    -189.25,
+    -137.97,
+    -173.37,
+    -123.31,
+    -122.06,
+    -112.33,
+    -91.51,
+    -84.24,
+    -118.39,
+    -74.48,
+    -153.82,
+    -86.69,
+    -238.12,
+    -79.36,
+    -267.45,
+    -54.94,
+    -267.45,
+    -25.64,
+    -256.45,
+    -9.77,
+    -256.45,
+    9.77,
+    -267.45,
+    25.64,
+    -267.45,
+    54.94,
+    -238.12,
+    79.36,
+    -153.82,
+    86.69,
+    -118.39,
+    74.48,
+    -91.51,
+    84.24,
+    -122.06,
+    112.33,
+    -173.37,
+    123.31,
+    -189.25,
+    137.97,
+    -188.03,
+    186.8,
+    -164.82,
+    203.9,
+    -71.96,
+    202.67,
+    -8.43,
+    179.48,
+    47.77,
+    172.15,
+    70.98,
+    161.16,
+    73.43,
+    140.41,
+    57.54,
+    125.76,
+    -4.77,
+    112.33,
+    -4.77,
+    91.57,
+    24.56,
+    84.24,
+    57.54,
+    102.56,
+    112.52,
+    94.01,
+    160.17,
+    72.03,
+    216.38,
+    70.81,
+    246.92,
+    51.28,
+    309.23,
+    42.73,
+    323.89,
+    21.98
+  ],
+  "builtInMods": [
+    "armoredweapons"
+  ],
+  "center": [
+    210,
+    276
+  ],
+  "collisionRadius": 329,
+  "coversColor": "220,205,167,255",
+  "engineSlots": [
+    {
+      "angle": 180,
+      "location": [
+        -266.23,
+        41.51
+      ],
+      "style": "MIDLINE",
+      "length": 132.96,
+      "width": 40.29,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -266.23,
+        -41.51
+      ],
+      "style": "MIDLINE",
+      "length": 132.96,
+      "width": 40.29,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -247.9,
+        69.59
+      ],
+      "style": "MIDLINE",
+      "length": 64.75,
+      "width": 14.65,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -247.9,
+        -69.59
+      ],
+      "style": "MIDLINE",
+      "length": 64.75,
+      "width": 14.65,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -188.03,
+        156.28
+      ],
+      "style": "MIDLINE",
+      "length": 124.91,
+      "width": 37.85,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -188.03,
+        -156.28
+      ],
+      "style": "MIDLINE",
+      "length": 124.91,
+      "width": 37.85,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -186.81,
+        184.36
+      ],
+      "style": "MIDLINE",
+      "length": 75.75,
+      "width": 17.09,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -186.81,
+        -184.36
+      ],
+      "style": "MIDLINE",
+      "length": 75.75,
+      "width": 17.09,
+      "contrailSize": 64
+    }
+  ],
+  "height": 606,
+  "hullId": "platt_menelaus",
+  "hullName": "Menelaus",
+  "hullSize": "CAPITAL_SHIP",
+  "shieldCenter": [
+    27.0,
+    0.0
+  ],
+  "shieldRadius": 305,
+  "spriteName": "graphics/ships/platt/platt_menelaus.png",
+  "style": "MIDLINE",
+  "viewOffset": 0,
+  "weaponSlots": [
+    {
+      "angle": 0,
+      "arc": 179,
+      "id": "W01",
+      "locations": [
+        262.8,
+        0.0
+      ],
+      "mount": "TURRET",
+      "size": "LARGE",
+      "type": "BALLISTIC"
+    },
+    {
+      "angle": 0,
+      "arc": 199,
+      "id": "W02",
+      "locations": [
+        185.83,
+        0.0
+      ],
+      "mount": "TURRET",
+      "size": "LARGE",
+      "type": "BALLISTIC"
+    },
+    {
+      "angle": 23,
+      "arc": 184,
+      "id": "W03",
+      "locations": [
+        92.98,
+        59.83
+      ],
+      "mount": "TURRET",
+      "size": "LARGE",
+      "type": "ENERGY"
+    },
+    {
+      "angle": -23,
+      "arc": 184,
+      "id": "W04",
+      "locations": [
+        92.98,
+        -59.83
+      ],
+      "mount": "TURRET",
+      "size": "LARGE",
+      "type": "ENERGY"
+    },
+    {
+      "angle": 0,
+      "arc": 187,
+      "id": "W05",
+      "locations": [
+        70.98,
+        0.0
+      ],
+      "mount": "TURRET",
+      "size": "LARGE",
+      "type": "MISSILE"
+    },
+    {
+      "angle": 36,
+      "arc": 224,
+      "id": "W06",
+      "locations": [
+        7.45,
+        146.51
+      ],
+      "mount": "TURRET",
+      "size": "MEDIUM",
+      "type": "BALLISTIC"
+    },
+    {
+      "angle": -36,
+      "arc": 224,
+      "id": "W07",
+      "locations": [
+        7.45,
+        -146.51
+      ],
+      "mount": "TURRET",
+      "size": "MEDIUM",
+      "type": "BALLISTIC"
+    },
+    {
+      "angle": 113,
+      "arc": 268,
+      "id": "W08",
+      "locations": [
+        -91.51,
+        170.93
+      ],
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "ENERGY"
+    },
+    {
+      "angle": -113,
+      "arc": 268,
+      "id": "W09",
+      "locations": [
+        -91.51,
+        -170.93
+      ],
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "ENERGY"
+    },
+    {
+      "angle": 55,
+      "arc": 195,
+      "id": "W10",
+      "locations": [
+        149.18,
+        58.6
+      ],
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "BALLISTIC"
+    },
+    {
+      "angle": -55,
+      "arc": 195,
+      "id": "W11",
+      "locations": [
+        149.18,
+        -58.6
+      ],
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "BALLISTIC"
+    },
+    {
+      "angle": 180,
+      "arc": 260,
+      "id": "W12",
+      "locations": [
+        -119.61,
+        0.0
+      ],
+      "mount": "TURRET",
+      "size": "MEDIUM",
+      "type": "ENERGY"
+    }
+  ],
+  "width": 420
+}

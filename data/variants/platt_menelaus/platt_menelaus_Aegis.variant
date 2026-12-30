@@ -1,0 +1,69 @@
+{
+  "displayName": "Aegis",
+  "variantId": "platt_menelaus_Aegis",
+  "hullId": "platt_menelaus",
+  "goalVariant": true,
+  "fluxVents": 50,
+  "fluxCapacitors": 22,
+  "hullMods": [
+    "targetingunit",
+    "hardenedshieldemitter",
+    "missleracks",
+    "pointdefenseai",
+    "turretgyros",
+    "magazines",
+    "reinforcedhull"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W01": "mark9"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W02": "hephag"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W03": "hil"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W06": "hveldriver",
+        "W07": "hveldriver"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W05": "dragonpod"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W04": "guardian",
+        "W08": "pdburst",
+        "W09": "pdlaser",
+        "W10": "vulcan",
+        "W11": "vulcan",
+        "W12": "heavyburst"
+      }
+    }
+  ]
+}

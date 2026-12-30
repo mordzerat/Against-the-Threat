@@ -1,0 +1,374 @@
+{
+  "bounds": [
+    157.16,
+    -36.57,
+    142.79,
+    -62.68,
+    106.2,
+    -71.83,
+    78.75,
+    -87.5,
+    80.06,
+    -113.62,
+    106.2,
+    -141.04,
+    196.37,
+    -171.08,
+    265.63,
+    -173.69,
+    289.16,
+    -189.36,
+    289.16,
+    -214.17,
+    240.8,
+    -248.13,
+    181.99,
+    -255.96,
+    125.8,
+    -278.16,
+    43.47,
+    -279.47,
+    -14.04,
+    -249.43,
+    -53.24,
+    -197.2,
+    -58.47,
+    -171.08,
+    -104.21,
+    -141.04,
+    -143.42,
+    -154.1,
+    -187.85,
+    -134.51,
+    -187.85,
+    -83.58,
+    -148.65,
+    -70.52,
+    -132.96,
+    -48.32,
+    -159.1,
+    -37.87,
+    -159.1,
+    -11.75,
+    -159.1,
+    11.75,
+    -159.1,
+    37.87,
+    -132.96,
+    48.32,
+    -148.65,
+    70.52,
+    -187.85,
+    83.58,
+    -187.85,
+    134.51,
+    -143.42,
+    154.1,
+    -104.21,
+    141.04,
+    -58.47,
+    171.08,
+    -53.24,
+    197.2,
+    -14.04,
+    249.43,
+    43.47,
+    279.47,
+    125.8,
+    278.16,
+    181.99,
+    255.96,
+    240.8,
+    248.13,
+    289.16,
+    214.17,
+    289.16,
+    189.36,
+    265.63,
+    173.69,
+    196.37,
+    171.08,
+    106.2,
+    141.04,
+    80.06,
+    113.62,
+    78.75,
+    87.5,
+    106.2,
+    71.83,
+    142.79,
+    62.68,
+    157.16,
+    36.57
+  ],
+  "builtInMods": [
+    "eccm"
+  ],
+  "center": [
+    286,
+    197
+  ],
+  "collisionRadius": 364,
+  "coversColor": "220,205,167,255",
+  "engineSlots": [
+    {
+      "angle": 180,
+      "location": [
+        -186.54,
+        113.62
+      ],
+      "style": "MIDLINE",
+      "length": 129.29,
+      "width": 39.18,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -186.54,
+        -113.62
+      ],
+      "style": "MIDLINE",
+      "length": 129.29,
+      "width": 39.18,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -186.54,
+        87.5
+      ],
+      "style": "MIDLINE",
+      "length": 57.5,
+      "width": 13.06,
+      "contrailSize": 32
+    },
+    {
+      "angle": 180,
+      "location": [
+        -186.54,
+        -87.5
+      ],
+      "style": "MIDLINE",
+      "length": 57.5,
+      "width": 13.06,
+      "contrailSize": 32
+    },
+    {
+      "angle": 180,
+      "location": [
+        -157.79,
+        19.59
+      ],
+      "style": "MIDLINE",
+      "length": 104,
+      "width": 30.04,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -157.79,
+        -19.59
+      ],
+      "style": "MIDLINE",
+      "length": 104,
+      "width": 30.04,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -54.55,
+        185.44
+      ],
+      "style": "MIDLINE",
+      "length": 98.02,
+      "width": 22.2,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -54.55,
+        -185.44
+      ],
+      "style": "MIDLINE",
+      "length": 98.02,
+      "width": 22.2,
+      "contrailSize": 64
+    }
+  ],
+  "height": 494,
+  "hullId": "platt_tethys",
+  "hullName": "Tethys",
+  "hullSize": "CAPITAL_SHIP",
+  "shieldCenter": [
+    50.0,
+    0.0
+  ],
+  "shieldRadius": 327,
+  "spriteName": "graphics/ships/platt/platt_tethys.png",
+  "style": "MIDLINE",
+  "viewOffset": 0,
+  "weaponSlots": [
+    {
+      "angle": 12,
+      "arc": 170,
+      "id": "W01",
+      "locations": [
+        193.76,
+        203.73
+      ],
+      "mount": "TURRET",
+      "size": "LARGE",
+      "type": "BALLISTIC"
+    },
+    {
+      "angle": -12,
+      "arc": 170,
+      "id": "W02",
+      "locations": [
+        193.76,
+        -203.73
+      ],
+      "mount": "TURRET",
+      "size": "LARGE",
+      "type": "BALLISTIC"
+    },
+    {
+      "angle": 45,
+      "arc": 220,
+      "id": "W03",
+      "locations": [
+        66.99,
+        241.6
+      ],
+      "mount": "TURRET",
+      "size": "LARGE",
+      "type": "ENERGY"
+    },
+    {
+      "angle": -45,
+      "arc": 220,
+      "id": "W04",
+      "locations": [
+        66.99,
+        -241.6
+      ],
+      "mount": "TURRET",
+      "size": "LARGE",
+      "type": "ENERGY"
+    },
+    {
+      "angle": 9,
+      "arc": 164,
+      "id": "W05",
+      "locations": [
+        60.46,
+        135.82
+      ],
+      "mount": "TURRET",
+      "size": "MEDIUM",
+      "type": "BALLISTIC"
+    },
+    {
+      "angle": -9,
+      "arc": 164,
+      "id": "W06",
+      "locations": [
+        60.46,
+        -135.82
+      ],
+      "mount": "TURRET",
+      "size": "MEDIUM",
+      "type": "BALLISTIC"
+    },
+    {
+      "angle": 0,
+      "arc": 143,
+      "id": "W07",
+      "locations": [
+        103.58,
+        39.18
+      ],
+      "mount": "TURRET",
+      "size": "LARGE",
+      "type": "MISSILE"
+    },
+    {
+      "angle": 0,
+      "arc": 143,
+      "id": "W08",
+      "locations": [
+        103.58,
+        -39.18
+      ],
+      "mount": "TURRET",
+      "size": "LARGE",
+      "type": "MISSILE"
+    },
+    {
+      "angle": 0,
+      "arc": 213,
+      "id": "W09",
+      "locations": [
+        59.15,
+        0.0
+      ],
+      "mount": "TURRET",
+      "size": "MEDIUM",
+      "type": "ENERGY"
+    },
+    {
+      "angle": 45,
+      "arc": 264,
+      "id": "W10",
+      "locations": [
+        1.65,
+        83.58
+      ],
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "BALLISTIC"
+    },
+    {
+      "angle": -45,
+      "arc": 264,
+      "id": "W11",
+      "locations": [
+        1.65,
+        -83.58
+      ],
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "BALLISTIC"
+    },
+    {
+      "angle": 132,
+      "arc": 272,
+      "id": "W12",
+      "locations": [
+        -49.32,
+        121.45
+      ],
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "ENERGY"
+    },
+    {
+      "angle": -132,
+      "arc": 272,
+      "id": "W13",
+      "locations": [
+        -49.32,
+        -121.45
+      ],
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "ENERGY"
+    }
+  ],
+  "width": 572
+}

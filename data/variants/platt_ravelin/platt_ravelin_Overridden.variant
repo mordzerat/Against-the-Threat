@@ -1,0 +1,56 @@
+{
+  "displayName": "Overridden",
+  "variantId": "platt_ravelin_Overridden",
+  "hullId": "platt_ravelin",
+  "goalVariant": true,
+  "fluxVents": 14,
+  "fluxCapacitors": 5,
+  "hullMods": [
+    "safetyoverrides",
+    "hardened_subsystems",
+    "hardenedshieldemitter"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W02": "chaingun"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W01": "heavymg"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W03": "ionpulser"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "ALTERNATING",
+      "weapons": {
+        "W04": "gorgon",
+        "W05": "gorgon"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W06": "pdlaser",
+        "W07": "pdlaser",
+        "W08": "pdlaser",
+        "W09": "pdlaser"
+      }
+    }
+  ]
+}

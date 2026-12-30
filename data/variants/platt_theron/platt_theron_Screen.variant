@@ -1,0 +1,66 @@
+{
+  "displayName": "Screen",
+  "variantId": "platt_theron_Screen",
+  "hullId": "platt_theron",
+  "goalVariant": true,
+  "fluxVents": 41,
+  "fluxCapacitors": 23,
+  "hullMods": [
+    "targetingunit",
+    "hardenedshieldemitter",
+    "missleracks",
+    "pointdefenseai",
+    "turretgyros"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W01": "mark9"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W07": "pulselaser"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W03": "hammerrack"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W04": "sabotpod"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W05": "annihilatorpod"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W02": "devastator",
+        "W06": "heavyburst",
+        "W08": "pdburst",
+        "W09": "pdlaser",
+        "W10": "pdlaser",
+        "W11": "pdburst"
+      }
+    }
+  ]
+}

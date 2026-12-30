@@ -1,0 +1,69 @@
+{
+  "displayName": "Screen",
+  "variantId": "platt_menelaus_Screen",
+  "hullId": "platt_menelaus",
+  "goalVariant": true,
+  "fluxVents": 49,
+  "fluxCapacitors": 28,
+  "hullMods": [
+    "targetingunit",
+    "hardenedshieldemitter",
+    "missleracks",
+    "pointdefenseai",
+    "turretgyros",
+    "magazines",
+    "reinforcedhull"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W01": "multineedler"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W02": "hephag"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W03": "hil"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W06": "heavyac",
+        "W07": "heavyac"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W05": "hammerrack"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W04": "guardian",
+        "W08": "pdburst",
+        "W09": "pdlaser",
+        "W10": "vulcan",
+        "W11": "vulcan",
+        "W12": "heavyburst"
+      }
+    }
+  ]
+}

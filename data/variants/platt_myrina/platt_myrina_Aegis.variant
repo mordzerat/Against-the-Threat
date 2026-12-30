@@ -1,0 +1,59 @@
+{
+  "displayName": "Aegis",
+  "variantId": "platt_myrina_Aegis",
+  "hullId": "platt_myrina",
+  "goalVariant": true,
+  "fluxVents": 30,
+  "fluxCapacitors": 19,
+  "hullMods": [
+    "targetingunit",
+    "hardenedshieldemitter",
+    "missile_autoloader",
+    "turretgyros",
+    "stabilizedshieldemitter",
+    "reinforcedhull"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W01": "mark9"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W02": "gravitonbeam"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W04": "sabot"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W05": "gorgon"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W03": "heavyburst",
+        "W06": "vulcan",
+        "W07": "vulcan",
+        "W08": "pdburst",
+        "W09": "pdlaser"
+      }
+    }
+  ]
+}

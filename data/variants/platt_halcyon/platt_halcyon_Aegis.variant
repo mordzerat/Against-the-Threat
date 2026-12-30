@@ -1,0 +1,49 @@
+{
+  "displayName": "Aegis",
+  "variantId": "platt_halcyon_Aegis",
+  "hullId": "platt_halcyon",
+  "goalVariant": true,
+  "fluxVents": 14,
+  "fluxCapacitors": 3,
+  "hullMods": [
+    "targetingunit",
+    "expanded_deck_crew",
+    "hardenedshieldemitter",
+    "pointdefenseai",
+    "reinforcedhull",
+    "defensive_targeting_array"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W01": "gauss"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W02": "gorgonpod"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W03": "pdburst",
+        "W04": "pdburst",
+        "W05": "dualflak",
+        "W06": "dualflak",
+        "W07": "pdlaser"
+      }
+    }
+  ],
+  "wings": [
+    "broadsword_wing",
+    "gladius_wing"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "displayName": "Screen",
+  "variantId": "platt_ithaca_Screen",
+  "hullId": "platt_ithaca",
+  "goalVariant": true,
+  "fluxVents": 14,
+  "fluxCapacitors": 11,
+  "hullMods": [
+    "hardenedshieldemitter",
+    "missleracks",
+    "pointdefenseai",
+    "turretgyros",
+    "stabilizedshieldemitter",
+    "reinforcedhull"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W06": "gorgon",
+        "W07": "gorgon"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W01": "flak",
+        "W02": "heavyburst",
+        "W03": "heavyburst",
+        "W04": "pdburst",
+        "W05": "pdlaser",
+        "W08": "vulcan"
+      }
+    }
+  ],
+  "wings": [
+    "broadsword_wing",
+    "broadsword_wing",
+    "dagger_wing"
+  ]
+}

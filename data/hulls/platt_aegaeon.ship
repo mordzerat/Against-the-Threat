@@ -1,0 +1,551 @@
+{
+  "bounds": [
+    381.15,
+    -36.6,
+    362.85,
+    -60.53,
+    305.13,
+    -71.79,
+    271.35,
+    -101.34,
+    213.63,
+    -98.53,
+    200.97,
+    -125.27,
+    233.34,
+    -140.76,
+    303.72,
+    -144.98,
+    327.66,
+    -164.68,
+    327.66,
+    -205.5,
+    302.32,
+    -230.84,
+    215.04,
+    -237.88,
+    146.07,
+    -208.32,
+    144.66,
+    -166.09,
+    168.59,
+    -149.2,
+    168.59,
+    -122.46,
+    122.14,
+    -116.83,
+    70.05,
+    -142.16,
+    60.2,
+    -195.65,
+    110.87,
+    -225.21,
+    129.17,
+    -263.21,
+    117.91,
+    -298.4,
+    72.87,
+    -325.15,
+    -41.15,
+    -326.55,
+    -72.12,
+    -299.81,
+    -74.94,
+    -253.36,
+    -36.93,
+    -218.17,
+    -15.82,
+    -191.43,
+    -13.0,
+    -143.57,
+    -58.05,
+    -122.46,
+    -118.57,
+    -142.16,
+    -129.84,
+    -192.84,
+    -103.09,
+    -219.58,
+    -105.91,
+    -258.99,
+    -135.47,
+    -280.11,
+    -224.15,
+    -280.11,
+    -274.83,
+    -250.55,
+    -276.23,
+    -182.98,
+    -238.23,
+    -159.05,
+    -186.14,
+    -170.32,
+    -172.07,
+    -149.2,
+    -181.92,
+    -119.64,
+    -249.49,
+    -112.61,
+    -293.13,
+    -135.13,
+    -367.73,
+    -122.46,
+    -397.29,
+    -85.86,
+    -397.29,
+    -46.45,
+    -408.55,
+    -30.97,
+    -408.55,
+    -8.45,
+    -408.55,
+    8.45,
+    -408.55,
+    30.97,
+    -397.29,
+    46.45,
+    -397.29,
+    85.86,
+    -367.73,
+    122.46,
+    -293.13,
+    135.13,
+    -249.49,
+    112.61,
+    -181.92,
+    119.64,
+    -172.07,
+    149.2,
+    -186.14,
+    170.32,
+    -238.23,
+    159.05,
+    -276.23,
+    182.98,
+    -274.83,
+    250.55,
+    -224.15,
+    280.11,
+    -135.47,
+    280.11,
+    -105.91,
+    258.99,
+    -103.09,
+    219.58,
+    -129.84,
+    192.84,
+    -118.57,
+    142.16,
+    -58.05,
+    122.46,
+    -13.0,
+    143.57,
+    -15.82,
+    191.43,
+    -36.93,
+    218.17,
+    -74.94,
+    253.36,
+    -72.12,
+    299.81,
+    -41.15,
+    326.55,
+    72.87,
+    325.15,
+    117.91,
+    298.4,
+    129.17,
+    263.21,
+    110.87,
+    225.21,
+    60.2,
+    195.65,
+    70.05,
+    142.16,
+    122.14,
+    116.83,
+    168.59,
+    122.46,
+    168.59,
+    149.2,
+    144.66,
+    166.09,
+    146.07,
+    208.32,
+    215.04,
+    237.88,
+    302.32,
+    230.84,
+    327.66,
+    205.5,
+    327.66,
+    164.68,
+    303.72,
+    144.98,
+    233.34,
+    140.76,
+    200.97,
+    125.27,
+    213.63,
+    98.53,
+    271.35,
+    101.34,
+    305.13,
+    71.79,
+    362.85,
+    60.53,
+    381.15,
+    36.6
+  ],
+  "builtInMods": [
+    "turretgyros",
+    "armoredweapons"
+  ],
+  "center": [
+    335,
+    417
+  ],
+  "collisionRadius": 414,
+  "coversColor": "220,205,167,255",
+  "engineSlots": [
+    {
+      "angle": 180,
+      "location": [
+        -274.83,
+        206.91
+      ],
+      "style": "MIDLINE",
+      "length": 104,
+      "width": 26.74,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -274.83,
+        -206.91
+      ],
+      "style": "MIDLINE",
+      "length": 104,
+      "width": 26.74,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -273.42,
+        242.1
+      ],
+      "style": "MIDLINE",
+      "length": 104,
+      "width": 28.15,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -273.42,
+        -242.1
+      ],
+      "style": "MIDLINE",
+      "length": 104,
+      "width": 28.15,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -70.71,
+        297.0
+      ],
+      "style": "MIDLINE",
+      "length": 87.28,
+      "width": 19.71,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -70.71,
+        -297.0
+      ],
+      "style": "MIDLINE",
+      "length": 87.28,
+      "width": 19.71,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -395.89,
+        67.56
+      ],
+      "style": "MIDLINE",
+      "length": 157.94,
+      "width": 47.86,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -395.89,
+        -67.56
+      ],
+      "style": "MIDLINE",
+      "length": 157.94,
+      "width": 47.86,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -378.99,
+        106.97
+      ],
+      "style": "MIDLINE",
+      "length": 92.91,
+      "width": 21.11,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -378.99,
+        -106.97
+      ],
+      "style": "MIDLINE",
+      "length": 92.91,
+      "width": 21.11,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -407.15,
+        19.71
+      ],
+      "style": "MIDLINE",
+      "length": 106.82,
+      "width": 32.37,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -407.15,
+        -19.71
+      ],
+      "style": "MIDLINE",
+      "length": 106.82,
+      "width": 32.37,
+      "contrailSize": 64
+    }
+  ],
+  "height": 808,
+  "hullId": "platt_aegaeon",
+  "hullName": "Aegaeon",
+  "hullSize": "CAPITAL_SHIP",
+  "shieldCenter": [
+    -13.0,
+    0.0
+  ],
+  "shieldRadius": 403,
+  "spriteName": "graphics/ships/platt/platt_aegaeon.png",
+  "style": "MIDLINE",
+  "viewOffset": 0,
+  "weaponSlots": [
+    {
+      "angle": 0,
+      "arc": 201,
+      "id": "W01",
+      "locations": [
+        300.91,
+        0.0
+      ],
+      "mount": "TURRET",
+      "size": "LARGE",
+      "type": "ENERGY"
+    },
+    {
+      "angle": 31,
+      "arc": 203,
+      "id": "W02",
+      "locations": [
+        254.46,
+        185.8
+      ],
+      "mount": "TURRET",
+      "size": "LARGE",
+      "type": "BALLISTIC"
+    },
+    {
+      "angle": -31,
+      "arc": 203,
+      "id": "W03",
+      "locations": [
+        254.46,
+        -185.8
+      ],
+      "mount": "TURRET",
+      "size": "LARGE",
+      "type": "BALLISTIC"
+    },
+    {
+      "angle": 9,
+      "arc": 172,
+      "id": "W04",
+      "locations": [
+        140.44,
+        78.82
+      ],
+      "mount": "TURRET",
+      "size": "MEDIUM",
+      "type": "MISSILE"
+    },
+    {
+      "angle": -9,
+      "arc": 172,
+      "id": "W05",
+      "locations": [
+        140.44,
+        -78.82
+      ],
+      "mount": "TURRET",
+      "size": "MEDIUM",
+      "type": "MISSILE"
+    },
+    {
+      "angle": 0,
+      "arc": 183,
+      "id": "W06",
+      "locations": [
+        120.73,
+        0.0
+      ],
+      "mount": "TURRET",
+      "size": "LARGE",
+      "type": "MISSILE"
+    },
+    {
+      "angle": 73,
+      "arc": 219,
+      "id": "W07",
+      "locations": [
+        51.75,
+        267.44
+      ],
+      "mount": "TURRET",
+      "size": "LARGE",
+      "type": "BALLISTIC"
+    },
+    {
+      "angle": -73,
+      "arc": 219,
+      "id": "W08",
+      "locations": [
+        51.75,
+        -267.44
+      ],
+      "mount": "TURRET",
+      "size": "LARGE",
+      "type": "BALLISTIC"
+    },
+    {
+      "angle": 107,
+      "arc": 223,
+      "id": "W09",
+      "locations": [
+        -173.47,
+        230.84
+      ],
+      "mount": "TURRET",
+      "size": "LARGE",
+      "type": "BALLISTIC"
+    },
+    {
+      "angle": -107,
+      "arc": 223,
+      "id": "W10",
+      "locations": [
+        -173.47,
+        -230.84
+      ],
+      "mount": "TURRET",
+      "size": "LARGE",
+      "type": "BALLISTIC"
+    },
+    {
+      "angle": 64,
+      "arc": 214,
+      "id": "W11",
+      "locations": [
+        36.27,
+        88.68
+      ],
+      "mount": "TURRET",
+      "size": "MEDIUM",
+      "type": "ENERGY"
+    },
+    {
+      "angle": -64,
+      "arc": 214,
+      "id": "W12",
+      "locations": [
+        36.27,
+        -88.68
+      ],
+      "mount": "TURRET",
+      "size": "MEDIUM",
+      "type": "ENERGY"
+    },
+    {
+      "angle": 112,
+      "arc": 232,
+      "id": "W13",
+      "locations": [
+        -125.61,
+        97.12
+      ],
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "ENERGY"
+    },
+    {
+      "angle": -112,
+      "arc": 232,
+      "id": "W14",
+      "locations": [
+        -125.61,
+        -97.12
+      ],
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "ENERGY"
+    },
+    {
+      "angle": 163,
+      "arc": 211,
+      "id": "W15",
+      "locations": [
+        -270.6,
+        57.71
+      ],
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "BALLISTIC"
+    },
+    {
+      "angle": -163,
+      "arc": 211,
+      "id": "W16",
+      "locations": [
+        -270.6,
+        -57.71
+      ],
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "BALLISTIC"
+    }
+  ],
+  "width": 670
+}

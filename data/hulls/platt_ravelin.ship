@@ -1,0 +1,252 @@
+{
+  "bounds": [
+    70.81,
+    -12.28,
+    82.27,
+    -20.78,
+    84.18,
+    -38.72,
+    66.03,
+    -58.56,
+    44.07,
+    -60.44,
+    27.83,
+    -49.11,
+    22.1,
+    -29.28,
+    -1.78,
+    -22.67,
+    -9.42,
+    -27.39,
+    -3.69,
+    -42.5,
+    -14.19,
+    -58.56,
+    -32.34,
+    -63.28,
+    -45.71,
+    -51.94,
+    -50.48,
+    -37.78,
+    -73.4,
+    -33.06,
+    -78.18,
+    -14.17,
+    -68.63,
+    -5.67,
+    -68.63,
+    5.67,
+    -78.18,
+    14.17,
+    -73.4,
+    33.06,
+    -50.48,
+    37.78,
+    -45.71,
+    51.94,
+    -32.34,
+    63.28,
+    -14.19,
+    58.56,
+    -3.69,
+    42.5,
+    -9.42,
+    27.39,
+    -1.78,
+    22.67,
+    22.1,
+    29.28,
+    27.83,
+    49.11,
+    44.07,
+    60.44,
+    66.03,
+    58.56,
+    84.18,
+    38.72,
+    82.27,
+    20.78,
+    70.81,
+    12.28
+  ],
+  "builtInMods": [
+    "escort_package",
+    "pointdefenseai",
+    "platt_impact_baffles"
+  ],
+  "center": [
+    68,
+    82
+  ],
+  "collisionRadius": 97,
+  "coversColor": "220,205,167,255",
+  "engineSlots": [
+    {
+      "angle": 180,
+      "location": [
+        -76.27,
+        15.11
+      ],
+      "style": "MIDLINE",
+      "length": 50.62,
+      "width": 11.33,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -76.27,
+        -15.11
+      ],
+      "style": "MIDLINE",
+      "length": 50.62,
+      "width": 11.33,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -73.4,
+        26.44
+      ],
+      "style": "MIDLINE",
+      "length": 45.84,
+      "width": 10.39,
+      "contrailSize": 32
+    },
+    {
+      "angle": 180,
+      "location": [
+        -73.4,
+        -26.44
+      ],
+      "style": "MIDLINE",
+      "length": 45.84,
+      "width": 10.39,
+      "contrailSize": 32
+    }
+  ],
+  "height": 170,
+  "hullId": "platt_ravelin",
+  "hullName": "Ravelin",
+  "hullSize": "DESTROYER",
+  "shieldCenter": [
+    3.0,
+    0.0
+  ],
+  "shieldRadius": 95,
+  "spriteName": "graphics/ships/platt/platt_ravelin.png",
+  "style": "MIDLINE",
+  "viewOffset": 0,
+  "weaponSlots": [
+    {
+      "angle": 16,
+      "arc": 180,
+      "id": "W01",
+      "locations": [
+        59.35,
+        30.22
+      ],
+      "mount": "TURRET",
+      "size": "MEDIUM",
+      "type": "BALLISTIC"
+    },
+    {
+      "angle": -16,
+      "arc": 180,
+      "id": "W02",
+      "locations": [
+        59.35,
+        -30.22
+      ],
+      "mount": "TURRET",
+      "size": "MEDIUM",
+      "type": "BALLISTIC"
+    },
+    {
+      "angle": 0,
+      "arc": 210,
+      "id": "W03",
+      "locations": [
+        45.02,
+        0.0
+      ],
+      "mount": "TURRET",
+      "size": "MEDIUM",
+      "type": "ENERGY"
+    },
+    {
+      "angle": 22,
+      "arc": 132,
+      "id": "W04",
+      "locations": [
+        37.38,
+        45.33
+      ],
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "MISSILE"
+    },
+    {
+      "angle": -22,
+      "arc": 132,
+      "id": "W05",
+      "locations": [
+        37.38,
+        -45.33
+      ],
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "MISSILE"
+    },
+    {
+      "angle": 87,
+      "arc": 238,
+      "id": "W06",
+      "locations": [
+        -23.74,
+        44.39
+      ],
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "ENERGY"
+    },
+    {
+      "angle": -87,
+      "arc": 238,
+      "id": "W07",
+      "locations": [
+        -23.74,
+        -44.39
+      ],
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "ENERGY"
+    },
+    {
+      "angle": 144,
+      "arc": 215,
+      "id": "W08",
+      "locations": [
+        -56.21,
+        25.5
+      ],
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "ENERGY"
+    },
+    {
+      "angle": -144,
+      "arc": 215,
+      "id": "W09",
+      "locations": [
+        -56.21,
+        -25.5
+      ],
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "ENERGY"
+    }
+  ],
+  "width": 136
+}

@@ -1,0 +1,76 @@
+{
+  "displayName": "Screen",
+  "variantId": "platt_iapetus_Screen",
+  "hullId": "platt_iapetus",
+  "goalVariant": true,
+  "fluxVents": 50,
+  "fluxCapacitors": 37,
+  "hullMods": [
+    "targetingunit",
+    "hardenedshieldemitter",
+    "missleracks",
+    "pointdefenseai",
+    "turretgyros",
+    "stabilizedshieldemitter",
+    "magazines",
+    "reinforcedhull"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W01": "hil",
+        "W02": "hil"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W03": "mark9",
+        "W04": "mark9"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W11": "irautolance",
+        "W12": "irautolance"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W07": "hammerrack"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W08": "locust"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W05": "devastator",
+        "W06": "devastator",
+        "W09": "flak",
+        "W10": "flak",
+        "W13": "vulcan",
+        "W14": "vulcan",
+        "W15": "pdburst",
+        "W16": "pdlaser",
+        "W17": "pdlaser",
+        "W18": "pdburst"
+      }
+    }
+  ]
+}

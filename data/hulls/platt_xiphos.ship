@@ -1,0 +1,225 @@
+{
+  "bounds": [
+    91.13,
+    -6.79,
+    83.39,
+    -14.55,
+    67.9,
+    -16.49,
+    57.26,
+    -28.13,
+    25.32,
+    -29.1,
+    12.74,
+    -36.87,
+    16.61,
+    -44.63,
+    10.81,
+    -52.39,
+    -12.42,
+    -58.21,
+    -24.03,
+    -54.33,
+    -42.42,
+    -61.12,
+    -60.81,
+    -60.15,
+    -70.48,
+    -50.45,
+    -69.52,
+    -32.99,
+    -59.84,
+    -24.25,
+    -43.39,
+    -20.37,
+    -48.23,
+    -15.52,
+    -71.45,
+    -13.58,
+    -81.13,
+    -7.76,
+    -81.13,
+    -2.91,
+    -81.13,
+    2.91,
+    -81.13,
+    7.76,
+    -71.45,
+    13.58,
+    -48.23,
+    15.52,
+    -43.39,
+    20.37,
+    -59.84,
+    24.25,
+    -69.52,
+    32.99,
+    -70.48,
+    50.45,
+    -60.81,
+    60.15,
+    -42.42,
+    61.12,
+    -24.03,
+    54.33,
+    -12.42,
+    58.21,
+    10.81,
+    52.39,
+    16.61,
+    44.63,
+    12.74,
+    36.87,
+    25.32,
+    29.1,
+    57.26,
+    28.13,
+    67.9,
+    16.49,
+    83.39,
+    14.55,
+    91.13,
+    6.79
+  ],
+  "builtInMods": [
+    "fluxbreakers"
+  ],
+  "center": [
+    65,
+    85
+  ],
+  "collisionRadius": 96,
+  "coversColor": "220,205,167,255",
+  "engineSlots": [
+    {
+      "angle": 180,
+      "location": [
+        -80.16,
+        0.0
+      ],
+      "style": "MIDLINE",
+      "length": 67.74,
+      "width": 15.52,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -68.55,
+        36.87
+      ],
+      "style": "MIDLINE",
+      "length": 60.0,
+      "width": 13.58,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -68.55,
+        -36.87
+      ],
+      "style": "MIDLINE",
+      "length": 60.0,
+      "width": 13.58,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -67.58,
+        50.45
+      ],
+      "style": "MIDLINE",
+      "length": 51.29,
+      "width": 11.64,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -67.58,
+        -50.45
+      ],
+      "style": "MIDLINE",
+      "length": 51.29,
+      "width": 11.64,
+      "contrailSize": 64
+    }
+  ],
+  "height": 180,
+  "hullId": "platt_xiphos",
+  "hullName": "Xiphos",
+  "hullSize": "DESTROYER",
+  "shieldCenter": [
+    5.0,
+    0.0
+  ],
+  "shieldRadius": 96,
+  "spriteName": "graphics/ships/platt/platt_xiphos.png",
+  "style": "MIDLINE",
+  "viewOffset": 0,
+  "weaponSlots": [
+    {
+      "angle": 0,
+      "arc": 139,
+      "id": "W01",
+      "locations": [
+        44.68,
+        0.0
+      ],
+      "mount": "TURRET",
+      "size": "LARGE",
+      "type": "ENERGY"
+    },
+    {
+      "angle": 54,
+      "arc": 202,
+      "id": "W02",
+      "locations": [
+        -5.65,
+        41.72
+      ],
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "BALLISTIC"
+    },
+    {
+      "angle": -54,
+      "arc": 202,
+      "id": "W03",
+      "locations": [
+        -5.65,
+        -41.72
+      ],
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "BALLISTIC"
+    },
+    {
+      "angle": 9,
+      "arc": 122,
+      "id": "W04",
+      "locations": [
+        7.9,
+        22.31
+      ],
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "MISSILE"
+    },
+    {
+      "angle": -9,
+      "arc": 122,
+      "id": "W05",
+      "locations": [
+        7.9,
+        -22.31
+      ],
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "MISSILE"
+    }
+  ],
+  "width": 130
+}

@@ -1,0 +1,62 @@
+{
+  "displayName": "Aegis",
+  "variantId": "platt_isthmus_Aegis",
+  "hullId": "platt_isthmus",
+  "goalVariant": true,
+  "fluxVents": 42,
+  "fluxCapacitors": 17,
+  "hullMods": [
+    "targetingunit",
+    "hardenedshieldemitter",
+    "missleracks",
+    "pointdefenseai",
+    "turretgyros",
+    "reinforcedhull"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W01": "mark9",
+        "W02": "mark9"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W05": "dragon"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W07": "dragonpod"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W06": "hydra"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W03": "devastator",
+        "W04": "devastator",
+        "W08": "heavyburst",
+        "W09": "heavyburst",
+        "W10": "pdburst",
+        "W11": "pdlaser",
+        "W12": "pdlaser"
+      }
+    }
+  ]
+}

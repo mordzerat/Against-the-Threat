@@ -1,0 +1,67 @@
+{
+  "displayName": "Screen",
+  "variantId": "platt_aegisthus_Screen",
+  "hullId": "platt_aegisthus",
+  "goalVariant": true,
+  "fluxVents": 50,
+  "fluxCapacitors": 41,
+  "hullMods": [
+    "targetingunit",
+    "hardenedshieldemitter",
+    "missleracks",
+    "pointdefenseai",
+    "fluxbreakers",
+    "stabilizedshieldemitter",
+    "magazines",
+    "reinforcedhull"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W01": "mark9"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W02": "hephag"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W05": "ionpulser"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "ALTERNATING",
+      "weapons": {
+        "W06": "jackhammer",
+        "W07": "jackhammer"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W03": "devastator",
+        "W04": "devastator",
+        "W08": "heavyburst",
+        "W09": "heavyburst",
+        "W10": "vulcan",
+        "W11": "vulcan",
+        "W12": "pdburst",
+        "W13": "pdlaser",
+        "W14": "vulcan",
+        "W15": "vulcan"
+      }
+    }
+  ]
+}

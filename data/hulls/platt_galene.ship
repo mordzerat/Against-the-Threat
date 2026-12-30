@@ -1,0 +1,230 @@
+{
+  "bounds": [
+    69.02,
+    -7.12,
+    63.66,
+    -16.02,
+    43.11,
+    -20.48,
+    43.11,
+    -28.49,
+    60.98,
+    -28.49,
+    62.77,
+    -35.61,
+    75.28,
+    -47.18,
+    75.28,
+    -53.41,
+    64.55,
+    -59.65,
+    18.98,
+    -60.54,
+    -1.57,
+    -70.33,
+    -15.87,
+    -68.55,
+    -23.91,
+    -51.63,
+    -43.57,
+    -39.17,
+    -66.81,
+    -32.05,
+    -76.64,
+    -21.37,
+    -77.53,
+    -8.01,
+    -68.6,
+    -3.56,
+    -68.6,
+    3.56,
+    -77.53,
+    8.01,
+    -76.64,
+    21.37,
+    -66.81,
+    32.05,
+    -43.57,
+    39.17,
+    -23.91,
+    51.63,
+    -15.87,
+    68.55,
+    -1.57,
+    70.33,
+    18.98,
+    60.54,
+    64.55,
+    59.65,
+    75.28,
+    53.41,
+    75.28,
+    47.18,
+    62.77,
+    35.61,
+    60.98,
+    28.49,
+    43.11,
+    28.49,
+    43.11,
+    20.48,
+    63.66,
+    16.02,
+    69.02,
+    7.12
+  ],
+  "builtInMods": [
+    "expanded_deck_crew"
+  ],
+  "center": [
+    73,
+    82
+  ],
+  "collisionRadius": 97,
+  "coversColor": "220,205,167,255",
+  "engineSlots": [
+    {
+      "angle": 180,
+      "location": [
+        -75.74,
+        12.46
+      ],
+      "style": "MIDLINE",
+      "length": 55.4,
+      "width": 12.46,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -75.74,
+        -12.46
+      ],
+      "style": "MIDLINE",
+      "length": 55.4,
+      "width": 12.46,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -70.38,
+        25.82
+      ],
+      "style": "MIDLINE",
+      "length": 50.94,
+      "width": 11.57,
+      "contrailSize": 64
+    },
+    {
+      "angle": 180,
+      "location": [
+        -70.38,
+        -25.82
+      ],
+      "style": "MIDLINE",
+      "length": 50.94,
+      "width": 11.57,
+      "contrailSize": 64
+    }
+  ],
+  "height": 168,
+  "hullId": "platt_galene",
+  "hullName": "Galene",
+  "hullSize": "DESTROYER",
+  "shieldCenter": [
+    2.0,
+    0.0
+  ],
+  "shieldRadius": 96,
+  "spriteName": "graphics/ships/platt/platt_galene.png",
+  "style": "MIDLINE",
+  "viewOffset": 0,
+  "weaponSlots": [
+    {
+      "id": "BAY1",
+      "angle": 0,
+      "arc": 5,
+      "mount": "HIDDEN",
+      "size": "LARGE",
+      "type": "LAUNCH_BAY",
+      "locations": [
+        45,
+        41,
+        33.28,
+        40.95,
+        20.77,
+        40.95,
+        8.26,
+        40.95
+      ]
+    },
+    {
+      "id": "BAY2",
+      "angle": 0,
+      "arc": 5,
+      "mount": "HIDDEN",
+      "size": "LARGE",
+      "type": "LAUNCH_BAY",
+      "locations": [
+        45,
+        -41,
+        33.28,
+        -40.95,
+        20.77,
+        -40.95,
+        8.26,
+        -40.95
+      ]
+    },
+    {
+      "angle": 0,
+      "arc": 125,
+      "id": "W01",
+      "locations": [
+        28.81,
+        0.0
+      ],
+      "mount": "TURRET",
+      "size": "MEDIUM",
+      "type": "MISSILE"
+    },
+    {
+      "angle": 68,
+      "arc": 255,
+      "id": "W02",
+      "locations": [
+        -10.51,
+        39.17
+      ],
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "BALLISTIC"
+    },
+    {
+      "angle": -68,
+      "arc": 255,
+      "id": "W03",
+      "locations": [
+        -10.51,
+        -39.17
+      ],
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "BALLISTIC"
+    },
+    {
+      "angle": 0,
+      "arc": 196,
+      "id": "W04",
+      "locations": [
+        58.3,
+        0.0
+      ],
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "ENERGY"
+    }
+  ],
+  "width": 146
+}

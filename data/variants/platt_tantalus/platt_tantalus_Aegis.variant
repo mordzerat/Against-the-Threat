@@ -1,0 +1,82 @@
+{
+  "displayName": "Aegis",
+  "variantId": "platt_tantalus_Aegis",
+  "hullId": "platt_tantalus",
+  "goalVariant": true,
+  "fluxVents": 50,
+  "fluxCapacitors": 12,
+  "hullMods": [
+    "targetingunit",
+    "hardenedshieldemitter",
+    "missleracks",
+    "pointdefenseai",
+    "turretgyros",
+    "stabilizedshieldemitter",
+    "eccm",
+    "magazines",
+    "reinforcedhull"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W03": "hil",
+        "W12": "irautolance",
+        "W13": "irautolance"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W04": "mark9",
+        "W05": "mark9"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W07": "hveldriver",
+        "W08": "hveldriver"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W06": "squall"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W09": "dragon"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W10": "gorgonpod"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W01": "devastator",
+        "W02": "devastator",
+        "W11": "pdburst",
+        "W14": "vulcan",
+        "W15": "vulcan",
+        "W16": "pdlaser",
+        "W17": "pdlaser"
+      }
+    }
+  ]
+}

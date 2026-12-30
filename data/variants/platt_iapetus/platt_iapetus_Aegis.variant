@@ -1,0 +1,82 @@
+{
+  "displayName": "Aegis",
+  "variantId": "platt_iapetus_Aegis",
+  "hullId": "platt_iapetus",
+  "goalVariant": true,
+  "fluxVents": 50,
+  "fluxCapacitors": 23,
+  "hullMods": [
+    "targetingunit",
+    "hardenedshieldemitter",
+    "missleracks",
+    "pointdefenseai",
+    "turretgyros",
+    "stabilizedshieldemitter",
+    "magazines",
+    "reinforcedhull"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W09": "hveldriver",
+        "W10": "hveldriver"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W01": "hil",
+        "W02": "hil"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W03": "mark9",
+        "W04": "mark9"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W11": "irautolance",
+        "W12": "irautolance"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W07": "hydra"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W08": "locust"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W05": "devastator",
+        "W06": "devastator",
+        "W13": "vulcan",
+        "W14": "vulcan",
+        "W15": "pdburst",
+        "W16": "pdlaser",
+        "W17": "pdlaser",
+        "W18": "pdburst"
+      }
+    }
+  ]
+}

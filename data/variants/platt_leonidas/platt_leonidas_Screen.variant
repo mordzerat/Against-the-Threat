@@ -1,0 +1,52 @@
+{
+  "displayName": "Screen",
+  "variantId": "platt_leonidas_Screen",
+  "hullId": "platt_leonidas",
+  "goalVariant": true,
+  "fluxVents": 24,
+  "fluxCapacitors": 13,
+  "hullMods": [
+    "targetingunit",
+    "hardenedshieldemitter",
+    "missleracks",
+    "pointdefenseai",
+    "turretgyros",
+    "reinforcedhull"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W02": "heavyneedler",
+        "W03": "heavyneedler"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W06": "pulselaser"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W04": "sabotpod"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W01": "devastator",
+        "W05": "heavyburst",
+        "W07": "pdburst",
+        "W08": "pdlaser"
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "displayName": "Aegis",
+  "variantId": "platt_peltast_Aegis",
+  "hullId": "platt_peltast",
+  "goalVariant": true,
+  "fluxVents": 35,
+  "fluxCapacitors": 16,
+  "hullMods": [
+    "targetingunit",
+    "hardenedshieldemitter",
+    "missleracks",
+    "turretgyros",
+    "reinforcedhull"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W02": "mark9"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W03": "irautolance",
+        "W04": "irautolance"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "ALTERNATING",
+      "weapons": {
+        "W05": "gorgonpod",
+        "W06": "gorgonpod"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "W07": "dragon"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "W01": "devastator",
+        "W08": "flak",
+        "W09": "flak",
+        "W10": "pdburst",
+        "W11": "vulcan",
+        "W12": "vulcan"
+      }
+    }
+  ]
+}
