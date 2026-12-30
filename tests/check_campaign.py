@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 WELCOMING = {"platt_galene", "platt_pheron", "platt_ravelin", "platt_xiphos"}
-FRIENDLY = {"platt_akontion", "platt_ithaca"}
+FRIENDLY = {"platt_akontion", "platt_goshawk", "platt_ithaca"}
 
 
 def read(path):
@@ -22,7 +22,7 @@ def records(data):
         rows = list(csv.DictReader(stream))
     ids = {row["id"] for row in rows}
     known = read(factions / "persean_league.faction")["knownShips"]["hulls"]
-    assert len(ids) == len(rows) == len(known) == 29 and ids == set(known)
+    assert len(ids) == len(rows) == len(known) == 30 and ids == set(known)
     assert WELCOMING | FRIENDLY <= ids
     specs = {hid: read(data / "hulls" / (hid + ".ship")) for hid in ids}
     fits = {hid: ["Screen", "Aegis"] for hid in ids}
@@ -33,7 +33,7 @@ def records(data):
             fits[hid].append("Overridden")
     expected = {hid + "_" + name for hid, names in fits.items() for name in names}
     files = [p.stem for p in (data / "variants").rglob("*.variant")]
-    assert len(files) == len(expected) == 67 and set(files) == expected, "expected 29 Screen, 29 Aegis and 9 Overridden"
+    assert len(files) == len(expected) == 70 and set(files) == expected, "expected 30 Screen, 30 Aegis and 10 Overridden"
     roles = read(factions / "default_ship_roles.json")
     used = [vid for group in roles.values() for vid in group]
     assert len(used) == len(expected) and set(used) == expected, "expected one role per fit"
@@ -43,8 +43,10 @@ def records(data):
         spec = specs[hid]
         assert spec["hullId"] == hid and None not in row, hid
         assert {t.strip() for t in row["tags"].split(",")} == {"rare_bp", "req_military"}, hid
-        assert row["codex variant id"] == hid + "_Screen", hid
-        carrier = int(row["fighter bays"] or 0) > 0
+        assert row["codex variant id"] == hid + ("_Aegis" if hid == "platt_goshawk" else "_Screen"), hid
+        # The Goshawk's single flight deck supports a combat cruiser.
+        carrier = "CARRIER" in {hint.strip() for hint in row["hints"].split(",")}
+        assert carrier == (int(row["fighter bays"] or 0) > 0 and hid != "platt_goshawk"), hid
         role = {"DESTROYER": "carrierSmall" if carrier else "combatMedium",
                 "CRUISER": "carrierMedium" if carrier else "combatLarge",
                 "CAPITAL_SHIP": "carrierLarge" if carrier else "combatCapital"}[spec["hullSize"]]

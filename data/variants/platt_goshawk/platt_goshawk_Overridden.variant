@@ -1,0 +1,50 @@
+{
+  "displayName": "Overridden",
+  "variantId": "platt_goshawk_Overridden",
+  "hullId": "platt_goshawk",
+  "goalVariant": true,
+  "fluxVents": 16,
+  "fluxCapacitors": 9,
+  "hullMods": [
+    "safetyoverrides",
+    "hardened_subsystems"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 002": "phasebeam"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "heavymg",
+        "WS 003": "heavymg"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 004": "gorgon",
+        "WS 006": "gorgon"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 005": "pdlaser",
+        "WS 007": "pdlaser"
+      }
+    }
+  ],
+  "wings": [
+    "gladius_wing"
+  ]
+}

@@ -166,9 +166,9 @@ def main():
     expected = {hid + suffix for hid in ships for suffix in ("_Screen", "_Aegis")}
     expected.update(hid + "_Overridden" for hid, spec in specs.items() if can_override(spec))
     files = sorted((data / "variants").rglob("*.variant"))
-    require(len(ships) == 29 and len(expected) == 67, "expected 29 ships, 9 eligible for Safety Overrides")
+    require(len(ships) == 30 and len(expected) == 70, "expected 30 ships, 10 eligible for Safety Overrides")
     require(len(files) == len(expected) and {p.stem for p in files} == expected,
-            f"expected 67 stock fits, mismatches: {sorted(expected ^ {p.stem for p in files})}")
+            f"expected {len(expected)} stock fits, mismatches: {sorted(expected ^ {p.stem for p in files})}")
     missiles, hulls, variants = Counter(), set(), set()
     for path in files:
         try:
@@ -177,9 +177,19 @@ def main():
             spec, row = specs[hid], ships[hid]
             require(spec["hullId"] == hid == path.parent.name and v["variantId"] == path.stem
                     and path.stem == hid + "_" + v["displayName"] and v["goalVariant"] is True, "ID or goal mismatch")
-            require(row["codex variant id"] == hid + "_Screen", "codex does not reference the Screen fit")
+            codex = hid + ("_Aegis" if hid == "platt_goshawk" else "_Screen")
+            require(row["codex variant id"] == codex, f"codex does not reference {codex}")
             require(row["system id"] in systems, f"unknown system {row['system id']}")
             used, budget, launchers = check_variant(core, v, spec, row, weapons, wings, mods, pool)
+            if path.stem == "platt_goshawk_Aegis":
+                slot = {s["id"]: s for s in spec["weaponSlots"]}["WS 003"]
+                require((slot["size"], slot["type"], slot["mount"]) == ("MEDIUM", "COMPOSITE", "HARDPOINT"),
+                        "Goshawk needs the starboard medium composite hardpoint")
+                require(any(g["weapons"] == {"WS 003": "dragon"} for g in v["weaponGroups"])
+                        and launchers == {"dragon": 1, "gazer": 1, "gorgon": 1},
+                        "expected Dragonfire on WS 003 plus one Gazer and one Gorgon")
+                require(row["system id"] == "fastmissileracks" and v["wings"] == ["claw_wing"],
+                        "expected Fast Missile Racks and a Claw wing")
             if v["displayName"] in {"Aegis", "Overridden"}:
                 require(launchers.keys() & DEM, "missing League DEM launcher")
         except (ValueError, KeyError, OSError, TypeError) as exc:

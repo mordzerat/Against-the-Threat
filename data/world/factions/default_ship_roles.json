@@ -12,15 +12,18 @@
   },
   "combatLarge": {
     "platt_antaion_Screen": 0.76,
+    "platt_goshawk_Screen": 0.76,
     "platt_akontion_Screen": 0.76,
     "platt_leonidas_Screen": 0.76,
     "platt_myrina_Screen": 0.76,
     "platt_antaion_Aegis": 0.95,
+    "platt_goshawk_Aegis": 0.95,
     "platt_akontion_Aegis": 0.95,
     "platt_leonidas_Aegis": 1.14,
     "platt_myrina_Aegis": 0.95,
     "platt_akontion_Overridden": 0.19,
     "platt_antaion_Overridden": 0.19,
+    "platt_goshawk_Overridden": 0.19,
     "platt_myrina_Overridden": 0.19
   },
   "carrierSmall": {

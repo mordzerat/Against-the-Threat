@@ -1,0 +1,310 @@
+{
+  "hullId": "platt_goshawk",
+  "hullName": "Goshawk",
+  "hullSize": "CRUISER",
+  "spriteName": "graphics/ships/platt/platt_goshawk.png",
+  "style": "MIDLINE",
+  "width": 168,
+  "height": 219,
+  "viewOffset": 0,
+  "center": [
+    84,
+    104
+  ],
+  "bounds": [
+    103,
+    13,
+    103,
+    -13,
+    90,
+    -13,
+    72,
+    -21,
+    73,
+    -27,
+    87,
+    -27,
+    87,
+    -43,
+    77,
+    -43,
+    77,
+    -48,
+    35,
+    -62,
+    10,
+    -72,
+    -20,
+    -62,
+    -29,
+    -68,
+    -48,
+    -64,
+    -75,
+    -53,
+    -75,
+    -47,
+    -85,
+    -53,
+    -94,
+    -49,
+    -91.5,
+    -14,
+    -54,
+    -11,
+    -54,
+    11,
+    -91.5,
+    14,
+    -94,
+    49,
+    -85,
+    53,
+    -75,
+    47,
+    -75,
+    53,
+    -48,
+    64,
+    -29,
+    68,
+    -20,
+    62,
+    -2,
+    65,
+    71,
+    57,
+    84,
+    48,
+    84,
+    19,
+    76,
+    19,
+    90,
+    13
+  ],
+  "collisionRadius": 120,
+  "shieldCenter": [
+    1,
+    0
+  ],
+  "shieldRadius": 122,
+  "engineSlots": [
+    {
+      "location": [
+        -92,
+        44
+      ],
+      "angle": 180,
+      "width": 13,
+      "style": "MIDLINE",
+      "length": 55,
+      "contrailSize": 56
+    },
+    {
+      "location": [
+        -91,
+        33
+      ],
+      "angle": 180,
+      "width": 13,
+      "style": "MIDLINE",
+      "length": 55,
+      "contrailSize": 56
+    },
+    {
+      "location": [
+        -90,
+        21
+      ],
+      "angle": 180,
+      "width": 13,
+      "style": "MIDLINE",
+      "length": 55,
+      "contrailSize": 56
+    },
+    {
+      "location": [
+        -90,
+        -21
+      ],
+      "angle": 180,
+      "width": 13,
+      "style": "MIDLINE",
+      "length": 55,
+      "contrailSize": 56
+    },
+    {
+      "location": [
+        -91,
+        -33
+      ],
+      "angle": 180,
+      "width": 13,
+      "style": "MIDLINE",
+      "length": 55,
+      "contrailSize": 56
+    },
+    {
+      "location": [
+        -92,
+        -44
+      ],
+      "angle": 180,
+      "width": 13,
+      "style": "MIDLINE",
+      "length": 55,
+      "contrailSize": 56
+    },
+    {
+      "location": [
+        45,
+        60
+      ],
+      "angle": 90,
+      "width": 6,
+      "style": "MIDLINE",
+      "length": 17,
+      "contrailSize": 16
+    },
+    {
+      "location": [
+        -49,
+        64
+      ],
+      "angle": 90,
+      "width": 6,
+      "style": "MIDLINE",
+      "length": 17,
+      "contrailSize": 16
+    },
+    {
+      "location": [
+        30,
+        -65
+      ],
+      "angle": 270,
+      "width": 6,
+      "style": "MIDLINE",
+      "length": 17,
+      "contrailSize": 16
+    },
+    {
+      "location": [
+        -49,
+        -64
+      ],
+      "angle": 270,
+      "width": 6,
+      "style": "MIDLINE",
+      "length": 17,
+      "contrailSize": 16
+    }
+  ],
+  "weaponSlots": [
+    {
+      "id": "WS 001",
+      "locations": [
+        98,
+        0
+      ],
+      "angle": 0,
+      "arc": 10,
+      "mount": "HARDPOINT",
+      "size": "MEDIUM",
+      "type": "BALLISTIC"
+    },
+    {
+      "id": "WS 002",
+      "locations": [
+        53,
+        0
+      ],
+      "angle": 0,
+      "arc": 205,
+      "mount": "TURRET",
+      "size": "MEDIUM",
+      "type": "ENERGY"
+    },
+    {
+      "id": "WS 003",
+      "locations": [
+        79,
+        -34
+      ],
+      "angle": 0,
+      "arc": 10,
+      "mount": "HARDPOINT",
+      "size": "MEDIUM",
+      "type": "COMPOSITE"
+    },
+    {
+      "id": "WS 004",
+      "locations": [
+        35,
+        -44
+      ],
+      "angle": -22,
+      "arc": 146,
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "MISSILE"
+    },
+    {
+      "id": "WS 005",
+      "locations": [
+        -38,
+        -45
+      ],
+      "angle": -123,
+      "arc": 240,
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "ENERGY"
+    },
+    {
+      "id": "WS 006",
+      "locations": [
+        1,
+        53
+      ],
+      "angle": 22,
+      "arc": 146,
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "MISSILE"
+    },
+    {
+      "id": "WS 007",
+      "locations": [
+        -38,
+        45
+      ],
+      "angle": 123,
+      "arc": 240,
+      "mount": "TURRET",
+      "size": "SMALL",
+      "type": "ENERGY"
+    },
+    {
+      "id": "BAY1",
+      "type": "LAUNCH_BAY",
+      "mount": "HIDDEN",
+      "size": "LARGE",
+      "angle": 0,
+      "arc": 5,
+      "locations": [
+        72,
+        34,
+        53,
+        34,
+        34,
+        34,
+        15,
+        34
+      ]
+    }
+  ],
+  "builtInMods": [],
+  "coversColor": "220,205,167,255"
+}

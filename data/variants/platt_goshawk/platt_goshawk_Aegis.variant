@@ -1,0 +1,63 @@
+{
+  "displayName": "Aegis",
+  "variantId": "platt_goshawk_Aegis",
+  "hullId": "platt_goshawk",
+  "goalVariant": true,
+  "fluxVents": 26,
+  "fluxCapacitors": 9,
+  "hullMods": [
+    "targetingunit",
+    "missleracks",
+    "eccm"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "heavyac"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 003": "dragon"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 002": "irautolance"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 004": "gorgon"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 005": "pdlaser",
+        "WS 007": "pdlaser"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 006": "gazer"
+      }
+    }
+  ],
+  "wings": [
+    "claw_wing"
+  ]
+}
