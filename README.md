@@ -1,6 +1,6 @@
 # Against the Threat
 
-**[Download v1.1.0 (ZIP)](https://github.com/mordzerat/Against-the-Threat/releases/download/v1.1.0/Against-the-Threat-v1.1.0.zip)** · [Release notes](https://github.com/mordzerat/Against-the-Threat/releases/tag/v1.1.0)
+**[Download v1.1.1 (ZIP)](https://github.com/mordzerat/Against-the-Threat/releases/download/v1.1.1/Against-the-Threat-v1.1.1.zip)** · [Release notes](https://github.com/mordzerat/Against-the-Threat/releases/tag/v1.1.1)
 
 ## About
 
@@ -8,7 +8,7 @@
 
 The expansion adds 29 non-phase ships, from escort destroyers to siege titans, with 67 stock loadouts. All 29 ships have Screen and Aegis fits. Nine also have Overridden.
 
-**Version 1.1.0** rebuilds the artwork for all 29 hulls, reshapes their collision outlines and adds 180 lateral thrusters. Ship IDs, stats, deployment costs, weapon positions and loadouts are unchanged from v1.
+**Version 1.1.1** refines the exposed machinery and armor joints on Aegaeon, Asteria, Orpheus, Talos, Tantalus and Tethys. Five collision outlines now follow the revised silhouettes. Ship stats, deployment costs, weapon positions and loadouts are unchanged.
 
 - **Screen** protects the fleet with point defense and overlapping fields of fire.
 - **Aegis** pairs supporting guns with the League’s **directed energy munitions (DEMs)**. These missiles fire beams near the target. Smaller ships use Gorgons and Gazers to harass escorts. Heavier ships can launch Hydras around a target’s flanks or hit it with Dragonfire torpedoes.
@@ -42,7 +42,7 @@ The **Galene** and **Halcyon** Aegis fits use a Defensive Targeting Array. Their
 <details>
 <summary>Tri-Tachyon art preview · five designs in progress</summary>
 
-Crescent, Manta, Lance, Halo and Fork are sprite studies. They are not playable in v1.1.0.
+Crescent, Manta, Lance, Halo and Fork are sprite studies. They are not playable in v1.1.1.
 
 [![Five Tri-Tachyon ship designs with their new engine banks](Promotional/tri-tachyon-studies.png)](Promotional/tri-tachyon-studies.png)
 
@@ -70,7 +70,7 @@ All 29 ships can serve in Persean League military fleets. You can buy them throu
 
 **Blueprints.** Each ship has an individual blueprint in the Sector’s standard rare blueprint pool. You can find these while exploring, learn them and order ships through colony production without a commission.
 
-**Updating from v1.** All 29 hull IDs and 67 loadout IDs carry over. Keep a backup of your save and the [v1 release](https://github.com/mordzerat/Against-the-Threat/releases/tag/v1) until you have checked your fleet in v1.1.0.
+**Updating from v1 or v1.1.0.** All 29 hull IDs and 67 loadout IDs carry over. Keep a backup of your save and your [previous release](https://github.com/mordzerat/Against-the-Threat/releases) until you have checked your fleet in v1.1.1.
 
 ## Credits and license
 
