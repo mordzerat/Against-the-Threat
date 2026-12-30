@@ -1,12 +1,14 @@
 # Against the Threat
 
-**[Download v1 (ZIP)](https://github.com/mordzerat/Against-the-Threat/releases/download/v1/Against-the-Threat-v1.zip)** · [Release notes](https://github.com/mordzerat/Against-the-Threat/releases/tag/v1)
+**[Download v1.1.0 (ZIP)](https://github.com/mordzerat/Against-the-Threat/releases/download/v1.1.0/Against-the-Threat-v1.1.0.zip)** · [Release notes](https://github.com/mordzerat/Against-the-Threat/releases/tag/v1.1.0)
 
 ## About
 
 **Against the Threat** is a ship expansion for **[Starsector 0.98.5a-RC10](https://fractalsoftworks.com/)**. The current release adds ships for the **Persean League only**. Ships for the other seven factions are a work in progress (WIP).
 
 The expansion adds 29 non-phase ships, from escort destroyers to siege titans, with 67 stock loadouts. All 29 ships have Screen and Aegis fits. Nine also have Overridden.
+
+**Version 1.1.0** rebuilds the artwork for all 29 hulls, reshapes their collision outlines and adds 180 lateral thrusters. Ship IDs, stats, deployment costs, weapon positions and loadouts are unchanged from v1.
 
 - **Screen** protects the fleet with point defense and overlapping fields of fire.
 - **Aegis** pairs supporting guns with the League’s **directed energy munitions (DEMs)**. These missiles fire beams near the target. Smaller ships use Gorgons and Gazers to harass escorts. Heavier ships can launch Hydras around a target’s flanks or hit it with Dragonfire torpedoes.
@@ -37,6 +39,15 @@ The **Galene** and **Halcyon** Aegis fits use a Defensive Targeting Array. Their
 | Independents | 0 | WIP |
 | Pirates | 0 | WIP |
 
+<details>
+<summary>Tri-Tachyon art preview · five designs in progress</summary>
+
+Crescent, Manta, Lance, Halo and Fork are sprite studies. They are not playable in v1.1.0.
+
+[![Five Tri-Tachyon ship designs with their new engine banks](Promotional/tri-tachyon-studies.png)](Promotional/tri-tachyon-studies.png)
+
+</details>
+
 ## Installation
 
 No other mods are required. If you’re updating, back up your saves and move the previous mod folder out of `mods` before extracting the new one. Installing over the old folder leaves obsolete files behind.
@@ -59,7 +70,7 @@ All 29 ships can serve in Persean League military fleets. You can buy them throu
 
 **Blueprints.** Each ship has an individual blueprint in the Sector’s standard rare blueprint pool. You can find these while exploring, learn them and order ships through colony production without a commission.
 
-**A new campaign is recommended.** Older saves may refer to retired loadouts. Keep the previous mod version for those campaigns.
+**Updating from v1.** All 29 hull IDs and 67 loadout IDs carry over. Keep a backup of your save and the [v1 release](https://github.com/mordzerat/Against-the-Threat/releases/tag/v1) until you have checked your fleet in v1.1.0.
 
 ## Credits and license
 
