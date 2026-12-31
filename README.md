@@ -1,6 +1,6 @@
 # Against the Threat
 
-**[Download v1.2.0 (ZIP)](https://github.com/mordzerat/Against-the-Threat/releases/download/v1.2.0/Against-the-Threat-v1.2.0.zip)** · [Release notes](https://github.com/mordzerat/Against-the-Threat/releases/tag/v1.2.0)
+**[Download v1.2.1 (ZIP)](https://github.com/mordzerat/Against-the-Threat/releases/download/v1.2.1/Against-the-Threat-v1.2.1.zip)** · [Release notes](https://github.com/mordzerat/Against-the-Threat/releases/tag/v1.2.1)
 
 **[Starsector 0.98.5a-RC10](https://fractalsoftworks.com/) · Standalone · No required mods**
 
@@ -12,10 +12,12 @@ The League built its older midline fleet to fight the Hegemony. Then its captain
 
 For a broader **Persean League** campaign, enable both companions alongside Against the Threat. Each of the three mods works on its own or in any combination.
 
-- **[Persean League Additions](https://github.com/mordzerat/Persean-League-Additions/releases)** is the other program the yards launched after first contact. It adds eight specialist ships and twelve missions. Try a Ravelin escorting the Culverin while the battleship turns to line up its keel gun.
+- **[Persean League Additions](https://github.com/mordzerat/Persean-League-Additions/releases)** is the other program the yards launched after first contact. It adds ten specialist ships and fifteen missions. Try a Ravelin escorting the Culverin while the battleship turns to line up its keel gun.
 - **[Navies of the Persean League](https://github.com/mordzerat/Navies-of-the-Persean-League/releases)** gives nine regional commands their own patrol names, doctrines and ship preferences. Madeira favors the Goshawk and Ravelin, while Salamanca favors the Xiphos. Look for new patrols and hail their captains to learn whose colors they fly. They share League standing and use existing patrol routes.
 
 ## Installation
+
+**v1.2.1** packages League Impact Baffles in `jars/AgainstTheThreat.jar`. All 30 ships, 70 loadouts and gameplay effects are unchanged from v1.2.0. Replace the old folder so Starsector cannot also load the previous loose script.
 
 1. Close Starsector and back up your saves. Download the mod ZIP from the [latest release](https://github.com/mordzerat/Against-the-Threat/releases/latest).
 2. If updating, move the previous mod folder out of `mods` first to avoid leaving obsolete files behind. Extract `PL_AgainstTheThreat` into Starsector’s `mods` directory. Check that `mods/PL_AgainstTheThreat/mod_info.json` exists.
@@ -66,13 +68,15 @@ This release adds ships only to the **Persean League**. Ships for the Hegemony, 
 <details>
 <summary>Tri-Tachyon art preview · five designs in progress</summary>
 
-Crescent, Manta, Lance, Halo and Fork are sprite studies. They are not playable in v1.2.0.
+Crescent, Manta, Lance, Halo and Fork are sprite studies. They are not playable in v1.2.1.
 
 [![Five Tri-Tachyon ship designs with their new engine banks](Promotional/tri-tachyon-studies.png)](Promotional/tri-tachyon-studies.png)
 
 </details>
 
 ## Contributing
+
+The ZIP includes the compiled hullmod and its source under `src/`. To rebuild, put JDK 17 on your PATH and run `python build.py "/path/to/starsector-core"` with Python 3.10 or newer from the mod folder. Use the game directory containing `starfarer.api.jar`. The script rebuilds the JAR and writes the install ZIP and its SHA-256 checksum to `release/`.
 
 For bug reports, balance feedback and testing instructions, see the [contribution guide](CONTRIBUTING.md). Before your first pull request, read the [contributor agreement](CONTRIBUTOR-AGREEMENT.md) and follow the signing instructions in the [contributor list](CONTRIBUTORS.md).
 
