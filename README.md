@@ -1,6 +1,6 @@
 # Against the Threat
 
-**[Download v1.2.1 (ZIP)](https://github.com/mordzerat/Against-the-Threat/releases/download/v1.2.1/Against-the-Threat-v1.2.1.zip)** · [Release notes](https://github.com/mordzerat/Against-the-Threat/releases/tag/v1.2.1)
+**[Download v1.2.2 (ZIP)](https://github.com/mordzerat/Against-the-Threat/releases/download/v1.2.2/Against-the-Threat-v1.2.2.zip)** · [Release notes](https://github.com/mordzerat/Against-the-Threat/releases/tag/v1.2.2)
 
 **[Starsector 0.98.5a-RC10](https://fractalsoftworks.com/) · Standalone · No required mods**
 
@@ -17,7 +17,7 @@ For a broader **Persean League** campaign, enable both companions alongside Agai
 
 ## Installation
 
-**v1.2.1** packages League Impact Baffles in `jars/AgainstTheThreat.jar`. All 30 ships, 70 loadouts and gameplay effects are unchanged from v1.2.0. Replace the old folder so Starsector cannot also load the previous loose script.
+**v1.2.2** works with the in-game Version Checker in [LunaLib](https://github.com/Lukas22041/LunaLib), which tells you when an update is out. LunaLib is optional. All 30 ships, 70 loadouts and gameplay effects are unchanged from v1.2.0. If you are updating from v1.2.0 or older, replace the old folder so Starsector cannot also load the previous loose script.
 
 1. Close Starsector and back up your saves. Download the mod ZIP from the [latest release](https://github.com/mordzerat/Against-the-Threat/releases/latest).
 2. If updating, move the previous mod folder out of `mods` first to avoid leaving obsolete files behind. Extract `PL_AgainstTheThreat` into Starsector’s `mods` directory. Check that `mods/PL_AgainstTheThreat/mod_info.json` exists.
@@ -68,7 +68,7 @@ This release adds ships only to the **Persean League**. Ships for the Hegemony, 
 <details>
 <summary>Tri-Tachyon art preview · five designs in progress</summary>
 
-Crescent, Manta, Lance, Halo and Fork are sprite studies. They are not playable in v1.2.1.
+Crescent, Manta, Lance, Halo and Fork are sprite studies. They are not playable in v1.2.2.
 
 [![Five Tri-Tachyon ship designs with their new engine banks](Promotional/tri-tachyon-studies.png)](Promotional/tri-tachyon-studies.png)
 
